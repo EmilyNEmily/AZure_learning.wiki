@@ -53,3 +53,10 @@ Autoscale의 MinRu 는 MaxRU 의 10% 로 설정됨
 
 Serverless Max RU 보다 많은 호출이 발생하면 그 이상의 호출은 지연 처리 됨
 - timeout/error 처리 정책 추후에 나옴 
+
+
+# Azure Data Factory 
+
+ETL 도구. 데이터 이동 
+Azure 내에서 
+
