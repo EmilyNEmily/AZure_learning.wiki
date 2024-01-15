@@ -60,5 +60,14 @@ Serverless Max RU 보다 많은 호출이 발생하면 그 이상의 호출은 �
 # Azure Data Factory 
 
 ETL 도구. 데이터 이동 
-Azure 내에서 
+
+
+AWS S3 등도 소스로 하여 가져올 수 있음 
+만들어 둔 connection 은 재사용 가능 
+
+오류 발생에 대해서는 내부에 코드를 넣어서 rollback 시나리오를 넣을 수 있고
+증분 포인트에 대한 로직을 넣는 등 
+
+scource/target data size 에 대한 제한은 없음 
+- 비용 https://learn.microsoft.com/ko-kr/azure/data-factory/plan-manage-costs
 
