@@ -17,6 +17,34 @@ Composite indexing
 - order 안 넣으면 ascending 
 
 
-
 Change feed 를 활용하면 무중단 migration 같은 효과를 줄 수 있음
 - 변경 정보 + 값도 포함 가능 
+
+
+
+# Cognitive search --> AI search 
+
+- 인지적 search 
+
+
+# non relational 
+
+ComosDB 문서 최대 크기는 2MB
+일대다 - 데이터가 커지는 경우는 데이터가 포함되면 안되고 참조되어야 함 
+다대다 
+
+# partioning
+
+Account 
+  - Database 
+     - Container
+          - Physical partition ( VM 제한 에 해당 400~10000 RU / 10GB ) 
+                - Logical Partition ( 사용자가 넣는 partition key )
+
+
+데이터가 작을 때는 단일 partition 에만 데이터가 들어감 
+size limit 혹은 RU limit 에 걸리면 partitioning 됨 
+- 문제 되면 partition key 재정의 / repartitioning 을 해야 함 
+
+partition key는 중복성이 낮은 값 ( cardinality 가 높은 것 =unique일 가능성이 높은 것)을 잡는 게 추천 ( ex. userid 등 )
+ 
