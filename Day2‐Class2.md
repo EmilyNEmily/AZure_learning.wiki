@@ -48,3 +48,14 @@ size limit 혹은 RU limit 에 걸리면 partitioning 됨
 
 partition key는 중복성이 낮은 값 ( cardinality 가 높은 것 =unique일 가능성이 높은 것)을 잡는 게 추천 ( ex. userid 등 )
  
+읽기 vs 쓰기 
+- query 가 단일 파티션에서 읽을 수 있어야 효율적 
+- 읽기가 빈번한 경우 key 설정에 주의 
+
+값의 범위가 작은 경우 
+- 하나의 파티션에 넣고 싶은 경우에는 fake 용 value 를 하나 할당 함 
+
+
+
+
+
