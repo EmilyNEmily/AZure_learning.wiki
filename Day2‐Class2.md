@@ -56,6 +56,28 @@ partition key는 중복성이 낮은 값 ( cardinality 가 높은 것 =unique일
 - 하나의 파티션에 넣고 싶은 경우에는 fake 용 value 를 하나 할당 함 
 
 
+# replication strategy
 
 
+geo 설정 되어 있는 상태에서 write region 이 failover 발생 시 다른 region 으로 전환 됨 
+- read 복제는 되어 있음
 
+# Consistency 
+
+Comsoms 는 5 단계의 일관성 모델을 지원 함 
+- Strong : 완전 동기화 ( 쓰자마자 바로 읽을 수 있음 - 모든 리전에서) 
+- Bounded staleness : 동 리전에서는 쓰고 읽기 바로 됨 - 그 외의 리전들은 latency 는 있지만 동일하게 읽을 수 있음
+- session : 한 세션 안에서는 쓰고 나서 바로 읽을 수 있음 / 보장 
+          - session 이란 : 동 리전 , paired 된 리전(US west/east 등 ) 까지는 동일 세션 , 떨어진 리전에서는 latency 는 알 수 없음 (보장X)
+- consistent prefix : 전체 리전에 대해서 순서는 보장 되나 latency 는 알 수 없음 
+- eventual : 최종적으로는 ( 변경 순서도 상관 없음 ) 
+
+한 region 안의 여러 replica 는 4개 까지 지원 되는데 이건 ? 
+- session 으로 하면 strong 과 동일한 효과 
+
+구독에 따라 5000 마일 이상 떨어진 리전의 strong 을 지원하지 않을 수도 있음 
+
+
+DDB 는 Strong / eventually : 기본은 eventual 로 쓰고 있음 
+
+bnrsclo.udtest@gmail.com
