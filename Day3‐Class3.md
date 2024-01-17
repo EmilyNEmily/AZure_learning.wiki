@@ -40,3 +40,5 @@ Partition Key - Hash를 통한 distribution
 Partition key 저장공간+처리량 둘다 고려해야 함 
 
 Fan out query는 피해야 함 - 여러 파티션에 영향을 미치는 쿼리 
+
+
