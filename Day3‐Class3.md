@@ -42,3 +42,28 @@ Partition key 저장공간+처리량 둘다 고려해야 함
 Fan out query는 피해야 함 - 여러 파티션에 영향을 미치는 쿼리 
 
 
+* Brewer's cap theorem (2개는 만족 시킬 수 있어도 3개는 만족 시킬 수 없음 ) 
+- Consistency
+- Availability
+- Partition Tolerance 
+
+
+https://learn.microsoft.com/ko-kr/training/modules/monitor-responses-events-azure-cosmos-db-sql-api
+
+
+보안
+
+https://learn.microsoft.com/ko-kr/azure/cosmos-db/database-security?tabs=sql-api
+https://learn.microsoft.com/ko-kr/training/modules/implement-security-azure-cosmos-db-sql-api/2-implement-network-level-access-control
+
+
+vault 계정 키 관리 예제 
+
+
+https://learn.microsoft.com/ko-kr/training/modules/implement-security-azure-cosmos-db-sql-api/7-exercise-store-account-keys-azure-key-vault
+secret 생성이 안됨 
+
+서비스 할당량
+https://learn.microsoft.com/ko-kr/azure/cosmos-db/concepts-limits
+
+
