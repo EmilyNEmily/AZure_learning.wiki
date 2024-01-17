@@ -67,3 +67,8 @@ secret 생성이 안됨
 https://learn.microsoft.com/ko-kr/azure/cosmos-db/concepts-limits
 
 
+# Devops 를 위한 practice 
+
+https://learn.microsoft.com/ko-kr/azure/azure-resource-manager/management/overview
+
+https://learn.microsoft.com/ko-kr/training/paths/manage-cosmos-db-sql-api-solution-using-devops-practices/
