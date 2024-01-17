@@ -9,3 +9,34 @@ Order by 사용하려는 값이 (구성과 동일하게) indexing 되어 있어�
 composite 은 set 가 맞아야 함 
 
 Where 절에 포함된 필드면 indexing 없어도 order by 동작 함 
+
+
+https://learn.microsoft.com/ko-kr/azure/cosmos-db/index-policy
+
+Composite index 는 RDB 만큼의 자유도는 없으나 DDB 보다는 지원됨 
+
+# cache
+
+동일한 대략 읽기가 빈번한 경우
+
+전용 gateway 하에서 캐시를 동작 시키도록 구성
+
+https://learn.microsoft.com/ko-kr/azure/cosmos-db/how-to-configure-integrated-cache?tabs=dotnet
+
+cache 는 scalability 지원 max 5개 compute 자원
+- 지원 리전 ? 
+
+
+https://learn.microsoft.com/ko-kr/azure/cosmos-db/dedicated-gateway
+
+
+
+# Azure monitor 
+
+*
+Technical deepdive
+Partition Key - Hash를 통한 distribution 
+
+Partition key 저장공간+처리량 둘다 고려해야 함 
+
+Fan out query는 피해야 함 - 여러 파티션에 영향을 미치는 쿼리 
